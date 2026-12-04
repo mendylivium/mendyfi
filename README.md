@@ -2,7 +2,7 @@
 
 MendyFi RADIUS is a lightweight RADIUS server app that is easier to set up than the original PHP-based version. You run the backend on your own device (Windows or Linux), then manage it using the web frontend.
 
-Frontend URL: http://lite.mendyfi.site
+Frontend URL: http://radius.mendyfi.site
 
 ## Download
 
@@ -140,7 +140,7 @@ docker compose logs -f app
 
 ## Admin Login
 
-Login page: http://lite.waspradi.us/login
+Login page: http://radius.mendyfi.site/login
 
 Default admin credentials:
 
@@ -154,7 +154,7 @@ Example:
 
 ## Reseller Login
 
-Reseller login page: http://lite.waspradi.us/reseller/login
+Reseller login page: http://radius.mendyfi.site/reseller/login
 
 Reseller credential format:
 

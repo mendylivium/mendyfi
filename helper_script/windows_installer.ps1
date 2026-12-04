@@ -264,7 +264,7 @@ function Show-Status {
     Write-Host "Restart-Service $SERVICE_NAME" -ForegroundColor Yellow
     Write-Host "Get-Content $INSTALL_DIR\mendyfi.log -Tail 100" -ForegroundColor Yellow
     Write-Host ""
-    Write-Host "Frontend : http://lite.waspradi.us" -ForegroundColor Cyan
+    Write-Host "Frontend : http://radius.mendyfi.site" -ForegroundColor Cyan
     Write-Host "Login    : admin@<your_server_ip> / admin12345" -ForegroundColor Cyan
     Write-Host ""
 }
