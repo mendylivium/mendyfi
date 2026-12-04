@@ -2,7 +2,7 @@
 
 MendyFi RADIUS is a lightweight RADIUS server app that is easier to set up than the original PHP-based version. You run the backend on your own device (Windows or Linux), then manage it using the web frontend.
 
-Frontend URL: http://lite.waspradi.us
+Frontend URL: http://lite.mendyfi.site
 
 ## Download
 
